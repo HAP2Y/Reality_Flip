@@ -1,0 +1,43 @@
+/* ─── Reset ──────────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; width: 100%; overflow: hidden; }
+body { background: #000; }
+
+/* ─── App shell ──────────────────────────────────────────────────────────────── */
+.app-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ─── 3-D Page Flip ──────────────────────────────────────────────────────────── */
+.flip-container {
+  perspective: 2400px;
+  width: 100%;
+  height: 100%;
+}
+
+.flip-card {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.flip-card.flipped { transform: rotateY(180deg); }
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow-y: auto;
+  overflow-x: hidden;
+  pointer-events: none;
+}
+
+.flip-face-back { transform: rotateY(180deg); }
+
+.flip-card:not(.flipped) .flip-face-front { pointer-events: all; }
+.flip-card.flipped          .flip-face-back  { pointer-events: all; }

@@ -1,0 +1,61 @@
+/* ── CROSSWORD ─────────────────────────────────────────────────────────── */
+.cw-container{font-family:'Crimson Text',serif}
+.cw-solved{background:var(--paper-accent,#8b0000);color:#fff;padding:4px 8px;font-size:12px;margin-bottom:6px;text-align:center}
+.cw-grid{display:inline-flex;flex-direction:column;gap:1px;background:var(--paper-rule,#4a3728);border:2px solid var(--paper-rule,#4a3728);margin-bottom:8px}
+.cw-row{display:flex;gap:1px}
+.cw-black{width:28px;height:28px;background:var(--paper-ink,#1a1208)}
+.cw-cell{width:28px;height:28px;position:relative;background:var(--paper-bg,#f5edda);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.cw-cell.given{background:#e8e0ce}
+.cw-cell.in-word{background:#d8e8ff}
+.cw-cell.selected{background:#ffd700!important;outline:2px solid var(--paper-accent,#8b0000)}
+.cw-cell.error{background:#ffcccc!important}
+.cw-num{position:absolute;top:1px;left:2px;font-size:7px;color:var(--paper-mid,#6b5030);line-height:1;font-family:'Crimson Text',serif}
+.cw-letter{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--paper-ink,#1a1208);line-height:1}
+.cw-input{width:100%;height:100%;background:none;border:none;outline:none;text-align:center;font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--paper-ink,#1a1208);cursor:pointer;caret-color:transparent;text-transform:uppercase;padding:0}
+.cw-clues{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.cw-clue-col{}
+.cw-clue-head{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-mid,#6b5030);margin-bottom:4px;font-family:'Crimson Text',serif}
+.cw-clue-item{font-size:11px;line-height:1.4;margin-bottom:3px;color:var(--paper-ink,#1a1208)}
+.cw-clue-num{font-weight:700;color:var(--paper-accent,#8b0000)}
+.cw-actions{display:flex;gap:6px;margin-top:4px}
+.cw-btn{background:none;border:1px solid var(--paper-rule,#4a3728);padding:2px 8px;font-family:'Crimson Text',serif;font-size:12px;cursor:pointer;color:var(--paper-ink,#1a1208)}
+.cw-btn:hover{background:var(--paper-rule,#4a3728);color:var(--paper-bg,#f5edda)}
+
+/* ── SUDOKU ────────────────────────────────────────────────────────────── */
+.sdk-container{font-family:'Crimson Text',serif;font-size:13px;overflow:hidden;max-width:100%}
+.sdk-solved{background:var(--paper-accent,#8b0000);color:#fff;padding:4px 8px;font-size:12px;margin-bottom:6px;text-align:center}
+.sdk-grid{display:inline-flex;flex-direction:column;border:2px solid var(--paper-ink,#1a1208);margin-bottom:6px;max-width:100%}
+.sdk-row{display:flex}
+.sdk-box-border-b{border-bottom:2px solid var(--paper-ink,#1a1208)}
+.sdk-cell{
+  width:26px;height:26px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;cursor:pointer;
+  border:1px solid rgba(74,55,40,.3);
+  background:var(--paper-bg,#f5edda);
+  color:var(--paper-ink,#1a1208);
+  user-select:none;
+  transition:background .1s;
+}
+.sdk-box-border-r{border-right:2px solid var(--paper-ink,#1a1208)}
+.sdk-given{font-family:'Playfair Display',serif;font-weight:700;color:var(--paper-ink,#1a1208)}
+.sdk-input{color:var(--paper-accent,#8b0000);font-family:'Crimson Text',serif}
+.sdk-selected{background:#ffd700!important}
+.sdk-highlight{background:#f0e8d0}
+.sdk-same-num{background:#e0d0b0}
+.sdk-error{color:#cc0000!important;background:#ffe0e0!important}
+.sdk-numpad{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:6px;max-width:100%}
+.sdk-num-btn{
+  width:24px;height:24px;
+  background:none;border:1px solid var(--paper-rule,#4a3728);
+  font-family:'Playfair Display',serif;font-size:13px;font-weight:700;
+  cursor:pointer;color:var(--paper-ink,#1a1208);
+  display:flex;align-items:center;justify-content:center;
+}
+.sdk-num-btn:hover{background:var(--paper-rule,#4a3728);color:var(--paper-bg,#f5edda)}
+.sdk-erase{font-size:10px;color:var(--paper-accent,#8b0000)}
+.sdk-actions{display:flex;gap:6px;margin-bottom:4px}
+.sdk-btn{background:none;border:1px solid var(--paper-rule,#4a3728);padding:2px 8px;font-family:'Crimson Text',serif;font-size:12px;cursor:pointer;color:var(--paper-ink,#1a1208)}
+.sdk-btn:hover{background:var(--paper-rule,#4a3728);color:var(--paper-bg,#f5edda)}
+.sdk-hint{font-size:10px;color:var(--paper-mid,#6b5030);font-style:italic}
+
